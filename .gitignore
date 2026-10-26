@@ -1,0 +1,5 @@
+# Raw stat CSVs (~215 MB), not committed
+archive/
+
+__pycache__/
+.DS_Store
